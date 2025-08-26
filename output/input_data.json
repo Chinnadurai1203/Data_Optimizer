@@ -1,0 +1,83 @@
+{
+    "4f21b5b1-d26e-4bcf-9b30-6e80e6e55252": [
+        {
+            "text": "John from HR rated the document 7/10 on 2025-08-22T14:00:00Z",
+            "rating": 7.0,
+            "timestamp": "2025-08-22T14:00:00Z"
+        },
+        {
+            "text": "Sarah in Marketing loved the report. Rating: 9/10",
+            "rating": 9.0,
+            "timestamp": "2025-08-22T15:00:00Z"
+        },
+        {
+            "text": "The guide by Tom was confusing. No rating.",
+            "rating": null,
+            "timestamp": "2025-08-22T16:00:00Z"
+        },
+        {
+            "text": "Excellent project update. Rating: 8/10",
+            "rating": 8.0,
+            "timestamp": null
+        },
+        {
+            "text": "Content by Jane was error-free. Rating: 10/10",
+            "rating": 10.0,
+            "timestamp": "2025-08-22T18:00:00Z"
+        }
+    ],
+    "c0cd187d-7251-4ac1-8981-8b2f73087fe6": [
+        {
+            "text": "John from HR rated the document 7/10 on 2025-08-22T14:00:00Z",
+            "rating": 7.0,
+            "timestamp": "2025-08-22T14:00:00Z"
+        },
+        {
+            "text": "Sarah in Marketing loved the report. Rating: 9/10",
+            "rating": 9.0,
+            "timestamp": "2025-08-22T15:00:00Z"
+        },
+        {
+            "text": "The guide by Tom was confusing. No rating.",
+            "rating": null,
+            "timestamp": "2025-08-22T16:00:00Z"
+        },
+        {
+            "text": "Excellent project update. Rating: 8/10",
+            "rating": 8.0,
+            "timestamp": null
+        },
+        {
+            "text": "Content by Jane was error-free. Rating: 10/10",
+            "rating": 10.0,
+            "timestamp": "2025-08-22T18:00:00Z"
+        }
+    ],
+    "2f60a0c5-7cb3-4dc8-97f1-9c61b561aa64": [
+        {
+            "text": "John from HR rated the document 7/10 on 2025-08-22T14:00:00Z",
+            "rating": 7.0,
+            "timestamp": "2025-08-22T14:00:00Z"
+        },
+        {
+            "text": "Sarah in Marketing loved the report. Rating: 9/10",
+            "rating": 9.0,
+            "timestamp": "2025-08-22T15:00:00Z"
+        },
+        {
+            "text": "The guide by Tom was confusing. No rating.",
+            "rating": null,
+            "timestamp": "2025-08-22T16:00:00Z"
+        },
+        {
+            "text": "Excellent project update. Rating: 8/10",
+            "rating": 8.0,
+            "timestamp": null
+        },
+        {
+            "text": "Content by Jane was error-free. Rating: 10/10",
+            "rating": 10.0,
+            "timestamp": "2025-08-22T18:00:00Z"
+        }
+    ]
+}

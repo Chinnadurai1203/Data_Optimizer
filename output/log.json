@@ -1,0 +1,50 @@
+[
+    {
+        "batch_id": "6a19ba3d-5d65-4744-8cf3-17298120e29a",
+        "timestamp": "2025-08-26T07:26:50.326075",
+        "raw_file": "output/input_data.json",
+        "cleaned_file": "output/cleaned_data.json",
+        "metadata_file": "output/metadata.json",
+        "masked_file": "output/masked.json",
+        "blob_url": null,
+        "blob_name": null,
+        "records": 5,
+        "status": "error: 'InputData' object has no attribute 'get'"
+    },
+    {
+        "batch_id": "4f21b5b1-d26e-4bcf-9b30-6e80e6e55252",
+        "timestamp": "2025-08-26T07:28:47.372138",
+        "raw_file": "output/input_data.json",
+        "cleaned_file": "output/cleaned_data.json",
+        "metadata_file": "output/metadata.json",
+        "masked_file": "output/masked.json",
+        "blob_url": "https://clientintch.blob.core.windows.net/clientintchblobs/4f21b5b1-d26e-4bcf-9b30-6e80e6e55252_refined.blob?12345",
+        "blob_name": "4f21b5b1-d26e-4bcf-9b30-6e80e6e55252_refined.blob",
+        "records": 5,
+        "status": "success"
+    },
+    {
+        "batch_id": "c0cd187d-7251-4ac1-8981-8b2f73087fe6",
+        "timestamp": "2025-08-26T07:51:04.707169",
+        "raw_file": "output/input_data.json",
+        "cleaned_file": "output/cleaned_data.json",
+        "metadata_file": "output/metadata.json",
+        "masked_file": "output/masked.json",
+        "blob_url": "https://clientintch.blob.core.windows.net/clientintchblobs/c0cd187d-7251-4ac1-8981-8b2f73087fe6_refined.blob?12345",
+        "blob_name": "c0cd187d-7251-4ac1-8981-8b2f73087fe6_refined.blob",
+        "records": 5,
+        "status": "success"
+    },
+    {
+        "batch_id": "2f60a0c5-7cb3-4dc8-97f1-9c61b561aa64",
+        "timestamp": "2025-08-26T09:23:22.701758",
+        "raw_file": "output/input_data.json",
+        "cleaned_file": "output/cleaned_data.json",
+        "metadata_file": "output/metadata.json",
+        "masked_file": "output/refined_data.json",
+        "blob_url": "https://clientintch.blob.core.windows.net/clientintchblobs/2f60a0c5-7cb3-4dc8-97f1-9c61b561aa64_refined.blob?12345",
+        "blob_name": "2f60a0c5-7cb3-4dc8-97f1-9c61b561aa64_refined.blob",
+        "records": 5,
+        "status": "success"
+    }
+]
