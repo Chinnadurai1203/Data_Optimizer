@@ -46,5 +46,17 @@
         "blob_name": "2f60a0c5-7cb3-4dc8-97f1-9c61b561aa64_refined.blob",
         "records": 5,
         "status": "success"
+    },
+    {
+        "batch_id": "7193a347-f858-4d58-9a0d-67c68381ff31",
+        "timestamp": "2025-08-26T09:56:29.441558",
+        "raw_file": "output/input_data.json",
+        "cleaned_file": "output/cleaned_data.json",
+        "metadata_file": "output/metadata.json",
+        "masked_file": "output/refined_data.json",
+        "blob_url": "https://clientintch.blob.core.windows.net/clientintchblobs/7193a347-f858-4d58-9a0d-67c68381ff31_refined.blob?se=2025-08-26T11%3A56%3A29Z&sp=r&sv=2024-11-04&sr=b&sig=cCczHDG/lUB1HLecAb3mvFDZ4u5equu/sioaR0GYHKA%3D",
+        "blob_name": "7193a347-f858-4d58-9a0d-67c68381ff31_refined.blob",
+        "records": 5,
+        "status": "success"
     }
 ]
